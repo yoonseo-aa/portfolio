@@ -10,14 +10,27 @@
 </section>
 <section id="work"><small>01 / EXPERIENCE</small><h2>실무 경력</h2>
 <h3>㈜아이디 <em>웹개발팀 연구원 · 2023.12 – 2025.04</em></h3>
-<div class="grid">
-<div><strong>01</strong><h4>폐쇄망 데이터 연동</h4><b>문제</b><p>폐쇄망의 조직·회계 데이터를 외부 시스템으로 옮길 때 두 시스템의 데이터 구조가 달랐습니다.</p><b>구현</b><p>인증서 기반 암호화 통신을 적용하고 스키마에 맞춰 데이터를 정제·변환하는 ETL을 구현했습니다.</p><span>수동 데이터 이관 자동화</span></div>
-<div><strong>02</strong><h4>B2B 운영 플랫폼</h4><b>문제</b><p>관공서 약 60곳을 포함한 300여 고객사의 요청별 담당자와 처리 이력을 추적해야 했습니다.</p><b>구현</b><p>접수부터 담당자 배정·재배정까지 이력을 관리하고 역할별 대시보드와 협업 기능을 개발했습니다.</p><span>PDF·Excel 월간 보고서 자동 생성</span></div>
-<div><strong>03</strong><h4>강진군청 홈페이지 개편</h4><b>문제</b><p>기존 메뉴 구조를 개선하고 웹 접근성과 브라우저 호환성을 함께 고려해야 했습니다.</p><b>구현</b><p>정보 구조를 재설계하고 여러 화면에서 일관되게 사용할 템플릿과 공통 컴포넌트를 설계했습니다.</p><span>PHP · Python · jQuery · MySQL · Apache</span></div>
-</div>
-<details><summary>동적 게시판 시스템</summary><p>관리자가 유형과 필드를 정의하면 런타임에 테이블을 생성하고 JdbcTemplate 기반 동적 SQL로 데이터를 처리합니다. 목록·상세·작성 화면은 테마 컴포넌트를 조합해 라우터와 빌드 설정을 변경하지 않고 게시판 유형을 추가할 수 있게 했습니다.</p></details>
-<details><summary>Redis Streams 기반 감사 로그 처리</summary><p>로그인·데이터 변경·권한 변경 이벤트를 Redis Streams에 적재하고 별도 소비자가 검색 가능한 형태로 저장하도록 구현했습니다. 최대 300명의 가상 사용자를 설정한 k6 부하 테스트에서 API p95 응답 시간 증가폭은 5ms 이내였습니다.</p></details>
-<h3>㈜유니컴퍼니 <em>사원 · 2022.08 – 2023.02</em></h3><p>ERP와 연동되는 MES·WMS에서 입출고, 생산계획, 품질검사 화면을 개발하고 연동 데이터가 화면에 정확히 반영되는지 확인했습니다.</p></section>
+<ul aria-label="주요 업무" style="padding-left:1.25em;line-height:1.95;margin:12px 0 30px">
+<li>공공기관·기업 웹서비스 개발 및 운영, <strong>1,000건 이상의 기능 개선 및 유지보수</strong></li>
+<li><strong>300여 고객사 대상 B2B 통합 유지관리 플랫폼</strong> 개발</li>
+<li>동적 게시판 시스템 및 CMS 기능 고도화</li>
+<li>인증서 기반 폐쇄망 데이터 연계 및 ETL 자동화</li>
+<li>Elasticsearch 기반 통합 검색 및 Redis Streams 기반 감사 로그 시스템 구현</li>
+</ul>
+<h4>주요 프로젝트</h4>
+<details><summary>동적 게시판 시스템 개발</summary><p>관리자가 유형과 필드를 정의하면 런타임에 테이블을 생성하고 JdbcTemplate 기반 동적 SQL로 데이터를 처리합니다. 목록·상세·작성 화면은 테마 컴포넌트를 조합해 라우터와 빌드 설정을 변경하지 않고 게시판 유형을 추가할 수 있게 했습니다.</p></details>
+<details><summary>Redis Streams 기반 비동기 감사 로그 처리</summary><p>로그인·데이터 변경·권한 변경 이벤트를 Redis Streams에 적재하고 별도 소비자가 검색 가능한 형태로 저장하도록 구현했습니다. 최대 300명의 가상 사용자를 설정한 k6 부하 테스트에서 API p95 응답 시간 증가폭은 5ms 이내였습니다.</p></details>
+<details><summary>폐쇄망 데이터 연계 및 자동화</summary><p>폐쇄망의 조직·회계 데이터를 외부 시스템으로 옮길 때 두 시스템의 데이터 구조가 달랐습니다. 인증서 기반 암호화 통신을 적용하고 대상 시스템의 스키마에 맞춰 데이터를 정제·변환하는 ETL을 구현해 수동 이관 작업을 자동화했습니다.</p></details>
+<details><summary>B2B 통합 유지관리 플랫폼 개발</summary><p>공공기관 약 60곳을 포함한 300여 고객사의 요청을 접수하고 담당자 배정·재배정 이력을 추적할 수 있도록 구현했습니다. 역할별 대시보드와 협업 기능을 개발하고 월간 보고서를 PDF와 Excel로 자동 생성하도록 했습니다.</p></details>
+<details><summary>강진군청 홈페이지 개편</summary><p>웹 접근성과 브라우저 호환성을 고려해 메뉴와 정보 구조를 재설계하고, 여러 화면에서 일관되게 사용할 템플릿과 공통 컴포넌트를 설계했습니다.</p><p>PHP · Python · jQuery · MySQL · Apache</p></details>
+<h3>㈜유니컴퍼니 <em>사원 · 2022.08 – 2023.02</em></h3>
+<ul aria-label="주요 업무" style="padding-left:1.25em;line-height:1.95;margin:12px 0 30px">
+<li>ERP 연동 바코드 기반 <strong>통합 생산·물류 관리 시스템(MES/WMS) 구축</strong></li>
+<li>입출고·생산계획·품질검사 관리 화면 개발 및 데이터 시각화</li>
+<li>ERP 연동 데이터 정합성 검증</li>
+<li><strong>데이터 수집·정제·라벨링 및 데이터베이스 구축</strong></li>
+</ul>
+</section>
 <section id="projects"><small>02 / PROJECTS</small><h2>팀 프로젝트</h2>
 <article><figure><img src="/p6.webp" alt="YAMU 카드 혜택 앱"></figure>
 <div><em>2026.10.13 – 11.18 · 6인 · 백엔드</em><h3>YAMU</h3><b>카드 혜택 추천 및 모의 결제 서비스</b><p>통합 바코드와 POS 연동부터 승인·취소, 청구·환급까지 담당했습니다. 가장 큰 과제는 동시 요청을 제어하고 실제 출금 내역과 결제 기록을 일치시키는 일이었습니다. DB 트랜잭션만으로는 Redis의 바코드 상태와 외부 금융 API의 출금 결과를 함께 되돌릴 수 없어 단계별로 처리 방식을 나눴습니다.</p>
