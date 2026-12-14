@@ -21,7 +21,7 @@
 <section id="projects"><small>02 / PROJECTS</small><h2>팀 프로젝트</h2>
 <article><figure><img src="/p6.webp" alt="YAMU 카드 혜택 앱"></figure>
 <div><em>2026.10.13 – 11.18 · 6인 · 백엔드</em><h3>YAMU</h3><b>카드 혜택 추천 및 모의 결제 서비스</b><p>통합 바코드와 POS 연동부터 승인·취소, 청구·환급까지 담당했습니다. 가장 큰 과제는 동시 요청을 제어하고 실제 출금 내역과 결제 기록을 일치시키는 일이었습니다. DB 트랜잭션만으로는 Redis의 바코드 상태와 외부 금융 API의 출금 결과를 함께 되돌릴 수 없어 단계별로 처리 방식을 나눴습니다.</p>
-<span>동시 승인 요청 5건 중 1건만 성공 · 통합 테스트</span>
+<span>동시성 제어를 통한 중복 결제 방지 및 데이터 정합성 검증</span>
 </div><div class="cases"><h4>트러블슈팅</h4>
 <details open>
 <summary>동시 스캔과 중복 승인 요청을 단계별로 제어</summary>
