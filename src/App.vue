@@ -11,8 +11,8 @@
 <section id="work"><small>01 / EXPERIENCE</small><h2>실무 경력</h2>
 <h3>㈜아이디 <em>웹개발팀 연구원 · 2023.12 – 2025.04</em></h3>
 <ul aria-label="주요 업무" style="padding-left:1.25em;line-height:1.95;margin:12px 0 30px">
-<li>공공기관·기업 웹서비스 개발 및 운영, <strong>1,000건 이상의 기능 개선 및 유지보수</strong></li>
-<li><strong>300여 고객사 대상 B2B 통합 유지관리 플랫폼</strong> 개발</li>
+<li>공공기관·기업 웹서비스 개발 및 운영, 1,000건 이상의 기능 개선 및 유지보수</li>
+<li>300여 고객사 대상 B2B 통합 유지관리 플랫폼 개발</li>
 <li>동적 게시판 시스템 및 CMS 기능 고도화</li>
 <li>인증서 기반 폐쇄망 데이터 연계 및 ETL 자동화</li>
 <li>Elasticsearch 기반 통합 검색 및 Redis Streams 기반 감사 로그 시스템 구현</li>
