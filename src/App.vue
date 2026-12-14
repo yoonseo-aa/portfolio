@@ -25,10 +25,10 @@
 <details><summary>강진군청 홈페이지 개편</summary><p>웹 접근성과 브라우저 호환성을 고려해 메뉴와 정보 구조를 재설계하고, 여러 화면에서 일관되게 사용할 템플릿과 공통 컴포넌트를 설계했습니다.</p><p>PHP · Python · jQuery · MySQL · Apache</p></details>
 <h3>㈜유니컴퍼니 <em>사원 · 2022.08 – 2023.02</em></h3>
 <ul aria-label="주요 업무" style="padding-left:1.25em;line-height:1.95;margin:12px 0 30px">
-<li>ERP 연동 바코드 기반 <strong>통합 생산·물류 관리 시스템(MES/WMS) 구축</strong></li>
+<li>ERP 연동 바코드 기반 통합 생산·물류 관리 시스템(MES/WMS) 구축</li>
 <li>입출고·생산계획·품질검사 관리 화면 개발 및 데이터 시각화</li>
 <li>ERP 연동 데이터 정합성 검증</li>
-<li><strong>데이터 수집·정제·라벨링 및 데이터베이스 구축</strong></li>
+<li>데이터 수집·정제·라벨링 및 데이터베이스 구축</li>
 </ul>
 </section>
 <section id="projects"><small>02 / PROJECTS</small><h2>팀 프로젝트</h2>
